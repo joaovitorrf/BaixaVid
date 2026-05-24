@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baixar Vídeo do Kwai Sem Marca D'água Grátis | BaixaVid</title>
+  <meta name="description" content="Baixe vídeos do Kwai sem marca d'água em HD gratuitamente. Cole o link, clique em Baixar e salve no celular. Funciona no iPhone e Android. Sem cadastro.">
+  <meta name="keywords" content="baixar vídeo kwai, kwai sem marca d'água, download kwai, salvar vídeo kwai, kwai downloader, baixar kwai grátis">
+  <link rel="canonical" href="https://www.baixavid.com.br/pages/kwai/">
+  <meta property="og:title" content="Baixar Vídeo do Kwai Sem Marca D'água — BaixaVid">
+  <meta property="og:description" content="Baixe vídeos do Kwai sem marca d'água. Grátis, sem cadastro.">
+  <meta property="og:url" content="https://www.baixavid.com.br/pages/kwai/">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.baixavid.com.br/pages/kwai/">
+  <link rel="alternate" hreflang="en" href="https://www.baixavid.com.br/en/kwai/">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#00C853">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Como baixar vídeo do Kwai sem marca d'água",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "Copie o link do Kwai", "text": "No Kwai, toque em Compartilhar e depois em Copiar link." },
+      { "@type": "HowToStep", "position": 2, "name": "Cole no BaixaVid", "text": "Cole o link no campo acima e clique em Baixar." },
+      { "@type": "HowToStep", "position": 3, "name": "Escolha sem marca d'água", "text": "Selecione a opção 'Sem marca d'água' para baixar o vídeo limpo." }
+    ],
+    "totalTime": "PT1M"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.baixavid.com.br/" },
+      { "@type": "ListItem", "position": 2, "name": "Baixar Kwai", "item": "https://www.baixavid.com.br/pages/kwai/" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Como baixar vídeo do Kwai sem marca d'água?", "acceptedAnswer": { "@type": "Answer", "text": "Cole o link do vídeo Kwai no campo acima, clique em Baixar e selecione 'Sem marca d'água'. O download é feito em segundos." } },
+      { "@type": "Question", "name": "O Kwai downloader funciona no celular?", "acceptedAnswer": { "@type": "Answer", "text": "Sim! Funciona em qualquer celular Android ou iPhone, direto no navegador, sem instalar app." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header>
+  <a href="/" class="logo">⬇️ Baixa<span>Vid</span></a>
+  <button class="nav-toggle">☰</button>
+  <nav>
+    <a href="/pages/tiktok/">TikTok</a>
+    <a href="/pages/instagram/">Instagram</a>
+    <a href="/pages/youtube/">YouTube</a>
+    <a href="/pages/mp3/" style="color:var(--verde)">MP3 🔥</a>
+    <a href="/pages/kwai/" class="ativo">Kwai</a>
+    <a href="/pages/facebook/">Facebook</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <nav aria-label="Breadcrumb" style="margin-bottom:16px">
+      <ol style="display:flex;gap:8px;list-style:none;font-size:0.78rem;color:var(--cinza-texto);justify-content:center">
+        <li><a href="/" style="color:var(--cinza-texto);text-decoration:none">Início</a></li>
+        <li style="color:var(--cinza-borda)">›</li>
+        <li style="color:#FF6B00">Kwai</li>
+      </ol>
+    </nav>
+
+    <div class="badge" style="background:rgba(255,107,0,0.1);border-color:rgba(255,107,0,0.3);color:#FF6B00">
+      🎬 Kwai Downloader
+    </div>
+
+    <h1>Baixar Kwai<br><em>Sem Marca D'água</em></h1>
+    <p>Cole o link de qualquer vídeo do Kwai e baixe sem marca d'água em alta qualidade. Grátis, funciona no celular e no PC, sem instalar nada.</p>
+
+    <div class="download-box">
+      <div class="input-wrapper">
+        <button class="btn-colar" onclick="colarDaAreaDeTransferencia()">📋 Colar</button>
+        <input type="url" id="url-input" placeholder="https://www.kwai.com/..." autocomplete="off">
+        <button class="btn-baixar" id="btn-baixar" style="background:#FF6B00">⬇️ Baixar</button>
+      </div>
+      <div class="plataformas-suportadas">
+        <span class="plat-icon" style="background:rgba(255,107,0,0.1);border-color:rgba(255,107,0,0.3);color:#FF6B00">🎬 Kwai</span>
+        <span style="font-size:0.78rem;color:var(--cinza-texto)">Suporta links kwai.com e kwai.app</span>
+      </div>
+    </div>
+
+    <div id="loading" aria-live="polite" role="status">
+      <div class="loading-texto">Detectando o vídeo...</div>
+      <div class="loading-sub">Removendo marca d'água...</div>
+      <div class="progress-bar-container"><div class="progress-bar"></div></div>
+      <div class="ad-banner"><span>Anúncio</span></div>
+    </div>
+    <div id="resultado" aria-live="polite"></div>
+  </section>
+
+  <!-- TUTORIAL -->
+  <section style="background:var(--cinza-card);border-top:1px solid var(--cinza-borda);border-bottom:1px solid var(--cinza-borda)">
+    <div class="container">
+      <h2 class="section-titulo">Como baixar vídeo do Kwai — Passo a passo</h2>
+      <div class="passos">
+        <div class="passo">
+          <div class="passo-num">1</div>
+          <div class="passo-texto">
+            <h3>Abra o Kwai e encontre o vídeo</h3>
+            <p>No app do Kwai, encontre o vídeo que quer baixar. Pode ser do feed principal ou do perfil de algum criador.</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">2</div>
+          <div class="passo-texto">
+            <h3>Toque em Compartilhar e copie o link</h3>
+            <p>Toque no ícone de compartilhar (seta ou três pontos). Escolha "Copiar link" para salvar o link na memória do celular.</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">3</div>
+          <div class="passo-texto">
+            <h3>Cole aqui e clique em Baixar</h3>
+            <p>Abra o BaixaVid no navegador, toque no campo e cole o link. Clique no botão laranja "Baixar".</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">4</div>
+          <div class="passo-texto">
+            <h3>Escolha sem marca d'água</h3>
+            <p>Selecione "Sem marca d'água" para baixar o vídeo limpo em HD, ou "Só o áudio" se quiser apenas o MP3.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="container">
+      <h2 class="section-titulo">Perguntas sobre baixar Kwai</h2>
+      <div class="faq-lista">
+        <div class="faq-item">
+          <button class="faq-pergunta">Por que baixar Kwai sem marca d'água? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Quando você salva um vídeo diretamente pelo Kwai, ele adiciona a marca d'água do app. Para repostar em outras plataformas como Instagram ou TikTok, a versão sem marca d'água fica muito mais profissional.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">Funciona com links curtos do Kwai (kwai.app)? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Sim! O BaixaVid suporta tanto links longos (kwai.com/...) quanto links curtos de compartilhamento (kwai.app/...). Cole qualquer um dos dois.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">Posso baixar Kwai no Android? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Sim! Abra o Chrome ou qualquer navegador no Android, acesse o BaixaVid, cole o link e baixe. O vídeo vai direto para a galeria ou pasta Downloads.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO TEXT -->
+  <section style="background:var(--cinza-card);border-top:1px solid var(--cinza-borda)">
+    <div class="container" style="max-width:720px">
+      <h2 class="section-titulo" style="font-size:1.3rem">O Kwai no Brasil e o download de vídeos</h2>
+      <div style="font-size:0.88rem;color:var(--cinza-texto);line-height:1.9;display:flex;flex-direction:column;gap:12px">
+        <p>O Kwai é um dos aplicativos de vídeos curtos mais populares no Brasil, especialmente nas regiões Norte e Nordeste. Com milhões de usuários ativos, a plataforma tem se consolidado como uma alternativa ao TikTok para criadores de conteúdo brasileiros.</p>
+        <p>Como o TikTok, o Kwai adiciona automaticamente uma marca d'água nos vídeos baixados pelo app oficial. Para criadores que querem repostar seus próprios vídeos no Instagram, TikTok ou WhatsApp, isso é um problema. O BaixaVid resolve isso em segundos.</p>
+        <p>Basta copiar o link do vídeo no Kwai (disponível na opção "Compartilhar"), colar aqui, e baixar sem marca d'água. Funciona em qualquer celular Android ou iPhone, sem precisar instalar nenhum aplicativo extra.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">⬇️ Baixa<span>Vid</span></div>
+      <p class="footer-desc">Kwai sem marca d'água. Grátis, sem cadastro.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Plataformas</h4>
+      <ul>
+        <li><a href="/pages/kwai/">Baixar Kwai</a></li>
+        <li><a href="/pages/tiktok/">Baixar TikTok</a></li>
+        <li><a href="/pages/instagram/">Baixar Instagram</a></li>
+        <li><a href="/pages/mp3/">YouTube MP3</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/legal/termos/">Termos de Uso</a></li>
+        <li><a href="/legal/privacidade/">Privacidade</a></li>
+        <li><a href="/legal/dmca/">DMCA</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Idiomas</h4>
+      <ul>
+        <li><a href="/pages/kwai/">🇧🇷 Português</a></li>
+        <li><a href="/en/kwai/">🇺🇸 English</a></li>
+        <li><a href="/es/kwai/">🇪🇸 Español</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 <a href="/">BaixaVid</a>. Não somos afiliados ao Kwai.</p>
+  </div>
+</footer>
+
+<script src="/js/main.js" defer></script>
+</body>
+</html>

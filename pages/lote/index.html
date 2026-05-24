@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download em Lote — Baixar Vários Vídeos de Uma Vez | BaixaVid</title>
+  <meta name="description" content="Baixe vários vídeos do TikTok, Instagram e YouTube de uma vez. Cole múltiplos links e receba um arquivo ZIP. Grátis, ideal para criadores de conteúdo.">
+  <meta name="keywords" content="download em lote, baixar vários vídeos, múltiplos downloads, batch download vídeo, baixar tiktok em lote">
+  <link rel="canonical" href="https://www.baixavid.com.br/pages/lote/">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#00C853">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.baixavid.com.br/" },
+      { "@type": "ListItem", "position": 2, "name": "Download em Lote", "item": "https://www.baixavid.com.br/pages/lote/" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header>
+  <a href="/" class="logo">⬇️ Baixa<span>Vid</span></a>
+  <button class="nav-toggle">☰</button>
+  <nav>
+    <a href="/pages/tiktok/">TikTok</a>
+    <a href="/pages/instagram/">Instagram</a>
+    <a href="/pages/youtube/">YouTube</a>
+    <a href="/pages/mp3/" style="color:var(--verde)">MP3 🔥</a>
+    <a href="/pages/lote/" class="ativo">Lote 📦</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <nav aria-label="Breadcrumb" style="margin-bottom:16px">
+      <ol style="display:flex;gap:8px;list-style:none;font-size:0.78rem;color:var(--cinza-texto);justify-content:center">
+        <li><a href="/" style="color:var(--cinza-texto);text-decoration:none">Início</a></li>
+        <li style="color:var(--cinza-borda)">›</li>
+        <li style="color:var(--verde)">Download em Lote</li>
+      </ol>
+    </nav>
+
+    <div class="badge" style="background:rgba(156,39,176,0.1);border-color:rgba(156,39,176,0.3);color:#CE93D8">
+      📦 Download em Lote · Exclusivo BaixaVid
+    </div>
+
+    <h1>Baixar <em>Vários Vídeos</em><br>de Uma Vez</h1>
+    <p>Cole até 10 links de uma vez — de qualquer plataforma. Procesamos todos juntos e entregamos em um arquivo ZIP. Ideal para criadores de conteúdo.</p>
+
+    <div class="download-box">
+      <div class="lote-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+          <span style="font-family:'Sora',sans-serif;font-weight:700;font-size:0.9rem;color:var(--branco-puro)">📋 Cole os links (um por linha)</span>
+          <span id="contador-links" style="font-size:0.78rem;color:var(--cinza-texto)">0 / 10</span>
+        </div>
+        <textarea 
+          id="urls-lote" 
+          placeholder="https://www.tiktok.com/@usuario/video/123...
+https://www.instagram.com/reel/ABC...
+https://www.youtube.com/watch?v=XYZ...
+(um link por linha, máximo 10)"
+        ></textarea>
+
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn btn-verde" onclick="processarLote()" style="flex:1;justify-content:center">
+            ⬇️ Baixar Tudo em ZIP
+          </button>
+          <button class="btn btn-outline" onclick="limparLote()" style="padding:12px 16px">
+            🗑️ Limpar
+          </button>
+        </div>
+
+        <div style="margin-top:12px;padding:12px;background:rgba(0,200,83,0.05);border:1px solid rgba(0,200,83,0.15);border-radius:10px">
+          <p style="font-size:0.78rem;color:var(--cinza-texto);line-height:1.6">
+            ✅ Suporta: TikTok, Instagram, YouTube, Kwai, Facebook<br>
+            📦 Download entregue em arquivo .ZIP<br>
+            ⚡ Processamento paralelo — todos ao mesmo tempo<br>
+            🚫 Máximo de 10 links por vez
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="lote-resultado" style="max-width:680px;margin:16px auto;display:none"></div>
+  </section>
+
+  <!-- ═══ PARA QUEM É ════════════════ -->
+  <section style="background:var(--cinza-card);border-top:1px solid var(--cinza-borda);border-bottom:1px solid var(--cinza-borda)">
+    <div class="container">
+      <h2 class="section-titulo">Para quem é o download em lote?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🎬</div>
+          <h3>Criadores de conteúdo</h3>
+          <p>Baixe vídeos de referência em lote para criar compilações, análises ou inspiração para seus próprios vídeos.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>Social Media Managers</h3>
+          <p>Salve posts de múltiplas plataformas para análise de concorrência ou arquivamento rápido.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎓</div>
+          <h3>Educadores</h3>
+          <p>Baixe vídeos educativos para usar em aulas offline, sem depender de conexão com a internet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">⬇️ Baixa<span>Vid</span></div>
+      <p class="footer-desc">Download em lote. O único downloader BR com essa feature.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Plataformas</h4>
+      <ul>
+        <li><a href="/pages/tiktok/">TikTok</a></li>
+        <li><a href="/pages/instagram/">Instagram</a></li>
+        <li><a href="/pages/youtube/">YouTube</a></li>
+        <li><a href="/pages/mp3/">MP3</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/legal/termos/">Termos</a></li>
+        <li><a href="/legal/privacidade/">Privacidade</a></li>
+        <li><a href="/legal/dmca/">DMCA</a></li>
+      </ul>
+    </div>
+    <div class="footer-col"></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 <a href="/">BaixaVid</a>. Use apenas conteúdo que você tem direito de baixar.</p>
+  </div>
+</footer>
+
+<script src="/js/main.js" defer></script>
+<script>
+const textarea = document.getElementById('urls-lote');
+const contador = document.getElementById('contador-links');
+
+textarea.addEventListener('input', () => {
+  const links = textarea.value.split('\n').filter(l => l.trim()).length;
+  contador.textContent = `${links} / 10`;
+  contador.style.color = links > 10 ? '#ff4444' : 'var(--cinza-texto)';
+});
+
+function limparLote() {
+  textarea.value = '';
+  contador.textContent = '0 / 10';
+  document.getElementById('lote-resultado').style.display = 'none';
+}
+</script>
+</body>
+</html>

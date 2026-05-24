@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube to MP3 Converter Free Online — BaixaVid</title>
+  <meta name="description" content="Convert any YouTube video to MP3 online for free. Paste the link, click Convert, download your MP3 in seconds. Up to 320kbps quality. No sign-up, no app.">
+  <meta name="keywords" content="youtube to mp3, youtube mp3 converter, convert youtube to mp3 free, youtube mp3 download, youtube audio download, y2mate alternative">
+  <link rel="canonical" href="https://www.baixavid.com.br/en/mp3/">
+  <meta property="og:title" content="YouTube to MP3 Converter Free — BaixaVid">
+  <meta property="og:description" content="Convert YouTube to MP3 up to 320kbps. Free, instant, no sign-up.">
+  <meta property="og:url" content="https://www.baixavid.com.br/en/mp3/">
+  <link rel="alternate" hreflang="en" href="https://www.baixavid.com.br/en/mp3/">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.baixavid.com.br/pages/mp3/">
+  <link rel="alternate" hreflang="es" href="https://www.baixavid.com.br/es/mp3/">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#00C853">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to convert YouTube to MP3",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "Copy the YouTube link", "text": "Click Share on the video then Copy link, or copy from the address bar." },
+      { "@type": "HowToStep", "position": 2, "name": "Paste on BaixaVid", "text": "Paste the link in the field above and click Convert to MP3." },
+      { "@type": "HowToStep", "position": 3, "name": "Download your MP3", "text": "Choose quality (320kbps, 192kbps or 128kbps) and click Download." }
+    ],
+    "totalTime": "PT1M"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How to convert YouTube to MP3?", "acceptedAnswer": { "@type": "Answer", "text": "Paste the YouTube URL above, click Convert to MP3, choose your quality (up to 320kbps) and download. Takes under 30 seconds." } },
+      { "@type": "Question", "name": "Is this YouTube MP3 converter free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, completely free. No account, no payment, no download limit." } },
+      { "@type": "Question", "name": "What MP3 quality does BaixaVid support?", "acceptedAnswer": { "@type": "Answer", "text": "BaixaVid supports up to 320kbps — the highest quality available for MP3, virtually indistinguishable from a CD." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header>
+  <a href="/en/" class="logo">⬇️ Baixa<span>Vid</span></a>
+  <button class="nav-toggle">☰</button>
+  <nav>
+    <a href="/en/tiktok/">TikTok</a>
+    <a href="/en/instagram/">Instagram</a>
+    <a href="/en/youtube/">YouTube</a>
+    <a href="/en/mp3/" class="ativo" style="color:var(--verde)">YouTube MP3 🔥</a>
+    <a href="/en/facebook/">Facebook</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <nav aria-label="Breadcrumb" style="margin-bottom:16px">
+      <ol style="display:flex;gap:8px;list-style:none;font-size:0.78rem;color:var(--cinza-texto);justify-content:center">
+        <li><a href="/en/" style="color:var(--cinza-texto);text-decoration:none">Home</a></li>
+        <li style="color:var(--cinza-borda)">›</li>
+        <li style="color:var(--verde)">YouTube to MP3</li>
+      </ol>
+    </nav>
+
+    <div class="badge">🎵 YouTube to MP3 Converter · Free · Up to 320kbps</div>
+
+    <h1>YouTube to <em>MP3</em><br>Converter</h1>
+    <p>Convert any YouTube video to MP3 online, instantly, for free. Up to 320kbps quality. Supports regular videos, Shorts, and playlists. No sign-up, no app download.</p>
+
+    <div class="download-box">
+      <div class="input-wrapper">
+        <button class="btn-colar" onclick="colarDaAreaDeTransferencia()">📋 Paste</button>
+        <input type="url" id="url-input" placeholder="https://www.youtube.com/watch?v=..." autocomplete="off">
+        <button class="btn-baixar" id="btn-baixar" style="background:#FF0000">🎵 Convert</button>
+      </div>
+      <div class="plataformas-suportadas">
+        <span class="plat-icon" style="background:rgba(255,0,0,0.1);border-color:rgba(255,0,0,0.3);color:#FF0000">▶️ Videos</span>
+        <span class="plat-icon" style="background:rgba(255,0,0,0.1);border-color:rgba(255,0,0,0.3);color:#FF0000">📱 Shorts</span>
+        <span class="plat-icon" style="background:rgba(255,0,0,0.1);border-color:rgba(255,0,0,0.3);color:#FF0000">🔴 Live replays</span>
+      </div>
+    </div>
+
+    <div id="loading" aria-live="polite" role="status">
+      <div class="loading-texto">Detecting video...</div>
+      <div class="loading-sub">Extracting audio in high quality...</div>
+      <div class="progress-bar-container"><div class="progress-bar"></div></div>
+      <div class="ad-banner"><span>Advertisement</span></div>
+    </div>
+    <div id="resultado" aria-live="polite"></div>
+  </section>
+
+  <!-- QUALITY -->
+  <section style="background:var(--cinza-card);border-top:1px solid var(--cinza-borda);border-bottom:1px solid var(--cinza-borda)">
+    <div class="container">
+      <h2 class="section-titulo">Available MP3 quality options</h2>
+      <div class="features-grid">
+        <div class="feature-card" style="border-color:rgba(0,200,83,0.3)">
+          <div class="feature-icon">🏆</div>
+          <h3 style="color:var(--verde)">320 kbps — Best quality</h3>
+          <p>Studio quality. Recommended for headphones and speakers. Virtually identical to a CD.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎵</div>
+          <h3>192 kbps — Good quality</h3>
+          <p>Great balance between quality and file size. Perfect for most everyday listening.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>128 kbps — Small file</h3>
+          <p>Smaller file to save storage. Good for background music or radio-style listening.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TUTORIAL -->
+  <section>
+    <div class="container">
+      <h2 class="section-titulo">How to convert YouTube to MP3 — Step by step</h2>
+      <div class="passos">
+        <div class="passo">
+          <div class="passo-num">1</div>
+          <div class="passo-texto">
+            <h3>Copy the YouTube video URL</h3>
+            <p>On YouTube, click "Share" under the video then "Copy link". Or copy the URL directly from your browser's address bar.</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">2</div>
+          <div class="passo-texto">
+            <h3>Paste the link here</h3>
+            <p>Click the "📋 Paste" button or tap the field and paste (Ctrl+V). BaixaVid automatically detects it's a YouTube link.</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">3</div>
+          <div class="passo-texto">
+            <h3>Click "🎵 Convert"</h3>
+            <p>Wait a few seconds while we extract the audio. A preview with title and duration will appear.</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">4</div>
+          <div class="passo-texto">
+            <h3>Choose quality and download</h3>
+            <p>Select 320kbps, 192kbps or 128kbps. Click Download and the MP3 saves to your device.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="background:var(--cinza-card);border-top:1px solid var(--cinza-borda);border-bottom:1px solid var(--cinza-borda)">
+    <div class="container">
+      <h2 class="section-titulo">YouTube to MP3 FAQ</h2>
+      <div class="faq-lista">
+        <div class="faq-item">
+          <button class="faq-pergunta">Does BaixaVid support YouTube Shorts? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Yes! Paste any YouTube Shorts link (youtube.com/shorts/...) and convert to MP3 or download as MP4 — works exactly the same way.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">Can I convert long videos like podcasts or lectures? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Yes, BaixaVid supports videos of any length. Long podcasts, lectures, and interviews all convert normally — just note the file will be larger.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">Is 320kbps MP3 the same quality as the YouTube audio? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>320kbps is the maximum for MP3. YouTube streams audio at up to 256kbps (AAC), so 320kbps MP3 captures the full quality without loss.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">Are the MP3 files stored on your servers? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>No. Audio is processed and delivered directly to you. We don't store any content on our servers.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEO TEXT -->
+  <section>
+    <div class="container" style="max-width:720px">
+      <h2 class="section-titulo" style="font-size:1.3rem">The best free YouTube to MP3 converter online</h2>
+      <div style="font-size:0.88rem;color:var(--cinza-texto);line-height:1.9;display:flex;flex-direction:column;gap:12px">
+        <p>YouTube to MP3 conversion is one of the most searched things online — and for good reason. YouTube holds the world's largest collection of music, podcasts, lectures, meditations, and audio content. But streaming requires internet, and YouTube Premium is needed to listen offline or with the screen off.</p>
+        <p>Converting to MP3 solves this. You get a file that plays anywhere: in your car on a USB drive, on your music app without internet, on old MP3 players, or any device that supports audio. It's also the best way to archive a podcast episode before it gets removed.</p>
+        <p>BaixaVid converts YouTube to MP3 in under 30 seconds, up to 320kbps quality, completely free. No account, no watermark, no download limit. Just paste, convert, and download.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">⬇️ Baixa<span>Vid</span></div>
+      <p class="footer-desc">YouTube to MP3 converter. Free, fast, 320kbps.</p>
+      <div class="footer-idiomas">
+        <a href="/pages/mp3/" class="idioma-btn">🇧🇷 PT</a>
+        <a href="/en/mp3/" class="idioma-btn ativo">🇺🇸 EN</a>
+        <a href="/es/mp3/" class="idioma-btn">🇪🇸 ES</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>YouTube Tools</h4>
+      <ul>
+        <li><a href="/en/youtube/">Download MP4</a></li>
+        <li><a href="/en/mp3/">Convert to MP3</a></li>
+        <li><a href="/pages/thumbnail/">Download Thumbnail</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Other Platforms</h4>
+      <ul>
+        <li><a href="/en/tiktok/">TikTok Downloader</a></li>
+        <li><a href="/en/instagram/">Instagram Downloader</a></li>
+        <li><a href="/en/facebook/">Facebook Downloader</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/legal/termos/">Terms of Use</a></li>
+        <li><a href="/legal/privacidade/">Privacy Policy</a></li>
+        <li><a href="/legal/dmca/">DMCA</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 <a href="/en/">BaixaVid</a>. Use only content you have the right to download.</p>
+  </div>
+</footer>
+
+<script src="/js/main.js" defer></script>
+</body>
+</html>

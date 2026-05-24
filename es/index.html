@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BaixaVid — Descargar TikTok, Instagram, YouTube Gratis</title>
+  <meta name="description" content="Descarga videos de TikTok sin marca de agua, Instagram Reels, YouTube MP4 y MP3, Kwai y Facebook gratis. Sin registro, sin instalar app. Rápido y fácil.">
+  <meta name="keywords" content="descargar tiktok sin marca de agua, descargar reels instagram, youtube mp3 descargar, descargar videos gratis, descargador de videos online">
+  <link rel="canonical" href="https://www.baixavid.com.br/es/">
+  <meta property="og:title" content="BaixaVid — Descargar TikTok, Instagram, YouTube Gratis">
+  <meta property="og:description" content="Descarga videos sin marca de agua de cualquier plataforma. Gratis, rápido, sin registro.">
+  <meta property="og:url" content="https://www.baixavid.com.br/es/">
+  <meta property="og:locale" content="es_ES">
+  <link rel="alternate" hreflang="es" href="https://www.baixavid.com.br/es/">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.baixavid.com.br/">
+  <link rel="alternate" hreflang="en" href="https://www.baixavid.com.br/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.baixavid.com.br/">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#00C853">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "BaixaVid",
+    "url": "https://www.baixavid.com.br/es/",
+    "description": "Descarga videos de TikTok sin marca de agua, Instagram Reels, YouTube MP4 y MP3 gratis.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "All",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+    "inLanguage": "es"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "¿Cómo descargar TikTok sin marca de agua?", "acceptedAnswer": { "@type": "Answer", "text": "Pega el enlace del video TikTok en el campo de arriba, haz clic en Descargar y selecciona 'Sin marca de agua'. La descarga comienza en segundos." } },
+      { "@type": "Question", "name": "¿BaixaVid es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, BaixaVid es 100% gratuito. Sin cuenta, sin app, sin pago." } },
+      { "@type": "Question", "name": "¿Funciona en iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "¡Sí! BaixaVid funciona en cualquier dispositivo con navegador — iPhone, Android o computadora." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header>
+  <a href="/es/" class="logo">⬇️ Baixa<span>Vid</span></a>
+  <button class="nav-toggle">☰</button>
+  <nav>
+    <a href="/es/tiktok/">TikTok</a>
+    <a href="/es/instagram/">Instagram</a>
+    <a href="/es/youtube/">YouTube</a>
+    <a href="/es/mp3/" style="color:var(--verde)">YouTube MP3 🔥</a>
+    <a href="/es/facebook/">Facebook</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="badge">🌍 Descarga videos de cualquier plataforma · 100% Gratis</div>
+
+    <h1>Descargar Videos<br><em>Sin Marca de Agua</em></h1>
+    <p>Pega un enlace de TikTok, Instagram, YouTube, Kwai o Facebook. Detectamos la plataforma automáticamente. Sin registro, sin instalar nada.</p>
+
+    <div class="download-box">
+      <div class="input-wrapper">
+        <button class="btn-colar" onclick="colarDaAreaDeTransferencia()">📋 Pegar</button>
+        <input type="url" id="url-input" placeholder="Pega el enlace del video aquí..." autocomplete="off">
+        <button class="btn-baixar" id="btn-baixar">⬇️ Descargar</button>
+      </div>
+      <div class="plataformas-suportadas">
+        <span>Soporta:</span>
+        <a href="/es/tiktok/" class="plat-icon"><span class="dot dot-tiktok"></span> TikTok</a>
+        <a href="/es/instagram/" class="plat-icon"><span class="dot dot-instagram"></span> Instagram</a>
+        <a href="/es/youtube/" class="plat-icon"><span class="dot dot-youtube"></span> YouTube</a>
+        <a href="/es/facebook/" class="plat-icon"><span class="dot dot-facebook"></span> Facebook</a>
+      </div>
+    </div>
+
+    <div id="loading" aria-live="polite" role="status">
+      <div class="loading-texto">Detectando el video...</div>
+      <div class="loading-sub">Analizando calidad disponible...</div>
+      <div class="progress-bar-container"><div class="progress-bar"></div></div>
+      <div class="ad-banner"><span>Publicidad</span></div>
+    </div>
+    <div id="resultado" aria-live="polite"></div>
+  </section>
+
+  <div class="stats-bar">
+    <div class="stat"><span class="stat-num">5</span><span class="stat-label">Plataformas</span></div>
+    <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Gratis</span></div>
+    <div class="stat"><span class="stat-num">0</span><span class="stat-label">Registros</span></div>
+    <div class="stat"><span class="stat-num">4K</span><span class="stat-label">Calidad máxima</span></div>
+  </div>
+
+  <section>
+    <div class="container">
+      <h2 class="section-titulo">Descarga de cualquier plataforma</h2>
+      <p class="section-sub">Cada plataforma tiene su página dedicada con tutorial completo</p>
+      <div class="plat-grid">
+        <a href="/es/tiktok/" class="plat-card tiktok">
+          <div class="plat-emoji">🎵</div>
+          <div><h3>Descargar TikTok</h3><p>Sin marca de agua, calidad HD. Videos públicos.</p></div>
+          <span class="plat-arrow">Ver →</span>
+        </a>
+        <a href="/es/instagram/" class="plat-card instagram">
+          <div class="plat-emoji">📸</div>
+          <div><h3>Descargar Instagram</h3><p>Reels, Stories, IGTV en alta calidad.</p></div>
+          <span class="plat-arrow">Ver →</span>
+        </a>
+        <a href="/es/youtube/" class="plat-card youtube">
+          <div class="plat-emoji">▶️</div>
+          <div><h3>Descargar YouTube</h3><p>MP4 hasta 4K y MP3 de cualquier video.</p></div>
+          <span class="plat-arrow">Ver →</span>
+        </a>
+        <a href="/es/mp3/" class="plat-card mp3">
+          <div class="plat-emoji">🎵</div>
+          <div><h3>YouTube a MP3</h3><p>Convierte cualquier video a MP3 en segundos.</p></div>
+          <span class="plat-arrow" style="color:var(--verde)">🔥 Popular</span>
+        </a>
+        <a href="/es/facebook/" class="plat-card facebook">
+          <div class="plat-emoji">👥</div>
+          <div><h3>Descargar Facebook</h3><p>Videos públicos en HD y SD.</p></div>
+          <span class="plat-arrow">Ver →</span>
+        </a>
+        <a href="/pages/lote/" class="plat-card lote">
+          <div class="plat-emoji">📦</div>
+          <div><h3>Descarga en Lote</h3><p>Varios enlaces a la vez, exporta en ZIP.</p></div>
+          <span class="plat-arrow">Ver →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--cinza-card);border-top:1px solid var(--cinza-borda);border-bottom:1px solid var(--cinza-borda)">
+    <div class="container">
+      <h2 class="section-titulo">Cómo descargar videos — Paso a paso</h2>
+      <div class="passos">
+        <div class="passo">
+          <div class="passo-num">1</div>
+          <div class="passo-texto">
+            <h3>Copia el enlace del video</h3>
+            <p>Abre TikTok, Instagram, YouTube u otra plataforma. Toca "Compartir" y luego "Copiar enlace".</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">2</div>
+          <div class="passo-texto">
+            <h3>Pégalo aquí en BaixaVid</h3>
+            <p>Toca el campo de arriba y pega el enlace (Ctrl+V en PC o mantén presionado y elige "Pegar" en móvil).</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">3</div>
+          <div class="passo-texto">
+            <h3>Elige el formato y descarga</h3>
+            <p>Selecciona la calidad: 1080p HD, 720p, o MP3 solo audio. ¡Haz clic y listo!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="section-titulo">Preguntas frecuentes</h2>
+      <div class="faq-lista">
+        <div class="faq-item">
+          <button class="faq-pergunta">¿Cómo descargar TikTok sin marca de agua? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Pega el enlace del video TikTok en el campo de arriba, haz clic en Descargar y selecciona "Sin marca de agua". El video se descarga en HD sin el logo de TikTok.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">¿Funciona en iPhone y Android? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>¡Sí! BaixaVid funciona en cualquier dispositivo — iPhone (Safari/Chrome), Android, tablet o computadora de escritorio. No necesitas instalar ninguna aplicación.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">¿Hay límite de descargas? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Sin límites. Puedes descargar tantos videos como necesites, completamente gratis, sin crear una cuenta.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">¿Cómo convertir YouTube a MP3? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Visita nuestra página <a href="/es/mp3/">YouTube a MP3</a>, pega el enlace y haz clic en Convertir. Tu MP3 estará listo en segundos.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--cinza-card);border-top:1px solid var(--cinza-borda)">
+    <div class="container" style="text-align:center">
+      <h2 class="section-titulo" style="font-size:1.4rem">Disponible en 3 idiomas</h2>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a href="/" class="btn btn-outline">🇧🇷 Português (BR)</a>
+        <a href="/en/" class="btn btn-outline">🇺🇸 English</a>
+        <a href="/es/" class="btn btn-verde">🇪🇸 Español</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">⬇️ Baixa<span>Vid</span></div>
+      <p class="footer-desc">El descargador de videos. Gratis, sin registro, sin app.</p>
+      <div class="footer-idiomas">
+        <a href="/" class="idioma-btn">🇧🇷 PT</a>
+        <a href="/en/" class="idioma-btn">🇺🇸 EN</a>
+        <a href="/es/" class="idioma-btn ativo">🇪🇸 ES</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Plataformas</h4>
+      <ul>
+        <li><a href="/es/tiktok/">Descargar TikTok</a></li>
+        <li><a href="/es/instagram/">Descargar Instagram</a></li>
+        <li><a href="/es/youtube/">Descargar YouTube</a></li>
+        <li><a href="/es/mp3/">YouTube a MP3</a></li>
+        <li><a href="/es/facebook/">Descargar Facebook</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Herramientas</h4>
+      <ul>
+        <li><a href="/pages/thumbnail/">Thumbnail YouTube</a></li>
+        <li><a href="/pages/lote/">Descarga en lote</a></li>
+        <li><a href="/blog/">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/legal/termos/">Términos de Uso</a></li>
+        <li><a href="/legal/privacidade/">Privacidad</a></li>
+        <li><a href="/legal/dmca/">DMCA</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 <a href="/es/">BaixaVid</a>. No estamos afiliados con TikTok, Instagram, YouTube, Kwai o Facebook.</p>
+  </div>
+</footer>
+
+<script src="/js/main.js" defer></script>
+</body>
+</html>

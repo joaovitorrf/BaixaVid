@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baixar YouTube MP4 em HD — BaixaVid</title>
+  <meta name="description" content="Baixe qualquer vídeo do YouTube em MP4 até 4K. Cole o link, escolha 1080p, 720p ou 480p e baixe grátis. Também converte para MP3. Sem instalar app.">
+  <meta name="keywords" content="baixar youtube, youtube mp4, download youtube, baixar vídeo youtube, youtube downloader, youtube 1080p, baixar youtube grátis">
+  <link rel="canonical" href="https://www.baixavid.com.br/pages/youtube/">
+  <meta property="og:title" content="Baixar YouTube MP4 em HD — BaixaVid">
+  <meta property="og:description" content="Baixe vídeos do YouTube em 1080p, 720p e MP3. Grátis e sem instalar app.">
+  <meta property="og:url" content="https://www.baixavid.com.br/pages/youtube/">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.baixavid.com.br/pages/youtube/">
+  <link rel="alternate" hreflang="en" href="https://www.baixavid.com.br/en/youtube/">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#00C853">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.baixavid.com.br/" },
+      { "@type": "ListItem", "position": 2, "name": "Baixar YouTube", "item": "https://www.baixavid.com.br/pages/youtube/" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Como baixar vídeo do YouTube em MP4?", "acceptedAnswer": { "@type": "Answer", "text": "Cole o link do YouTube no campo acima, clique em Baixar e selecione a qualidade desejada: 1080p HD, 720p ou 480p em formato MP4." } },
+      { "@type": "Question", "name": "Posso baixar YouTube Shorts?", "acceptedAnswer": { "@type": "Answer", "text": "Sim! O BaixaVid suporta links de YouTube Shorts. Cole o link normalmente e baixe em MP4 ou MP3." } },
+      { "@type": "Question", "name": "Qual a resolução máxima para baixar do YouTube?", "acceptedAnswer": { "@type": "Answer", "text": "O BaixaVid suporta até 4K (2160p) quando disponível no vídeo original. A qualidade máxima mais comum é 1080p Full HD." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header>
+  <a href="/" class="logo">⬇️ Baixa<span>Vid</span></a>
+  <button class="nav-toggle">☰</button>
+  <nav>
+    <a href="/pages/tiktok/">TikTok</a>
+    <a href="/pages/instagram/">Instagram</a>
+    <a href="/pages/youtube/" class="ativo">YouTube</a>
+    <a href="/pages/mp3/" style="color:var(--verde)">MP3 🔥</a>
+    <a href="/pages/kwai/">Kwai</a>
+    <a href="/pages/facebook/">Facebook</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <nav aria-label="Breadcrumb" style="margin-bottom:16px">
+      <ol style="display:flex;gap:8px;list-style:none;font-size:0.78rem;color:var(--cinza-texto);justify-content:center">
+        <li><a href="/" style="color:var(--cinza-texto);text-decoration:none">Início</a></li>
+        <li style="color:var(--cinza-borda)">›</li>
+        <li style="color:#FF0000">YouTube</li>
+      </ol>
+    </nav>
+
+    <div class="badge" style="background:rgba(255,0,0,0.1);border-color:rgba(255,0,0,0.3);color:#FF0000">
+      ▶️ YouTube Downloader
+    </div>
+
+    <h1>Baixar YouTube<br><em>MP4 em até 4K</em></h1>
+    <p>Cole o link de qualquer vídeo do YouTube. Escolha entre 4K, 1080p, 720p ou MP3. Download grátis, sem cadastro, sem instalar nada.</p>
+
+    <div class="download-box">
+      <div class="input-wrapper">
+        <button class="btn-colar" onclick="colarDaAreaDeTransferencia()">📋 Colar</button>
+        <input type="url" id="url-input" placeholder="https://www.youtube.com/watch?v=..." autocomplete="off">
+        <button class="btn-baixar" id="btn-baixar" style="background:#FF0000">⬇️ Baixar</button>
+      </div>
+      <div class="plataformas-suportadas">
+        <span class="plat-icon" style="background:rgba(255,0,0,0.1);border-color:rgba(255,0,0,0.3);color:#FF0000">▶️ Vídeos</span>
+        <span class="plat-icon" style="background:rgba(255,0,0,0.1);border-color:rgba(255,0,0,0.3);color:#FF0000">📱 Shorts</span>
+        <span class="plat-icon" style="background:rgba(255,0,0,0.1);border-color:rgba(255,0,0,0.3);color:#FF0000">🔴 Lives</span>
+        <span class="plat-icon" style="background:rgba(0,200,83,0.1);border-color:rgba(0,200,83,0.3);color:var(--verde)">🎵 MP3</span>
+      </div>
+    </div>
+
+    <div id="loading" aria-live="polite" role="status">
+      <div class="loading-texto">Detectando o vídeo...</div>
+      <div class="loading-sub">Analisando qualidades disponíveis...</div>
+      <div class="progress-bar-container"><div class="progress-bar"></div></div>
+      <div class="ad-banner"><span>Anúncio</span></div>
+    </div>
+    <div id="resultado" aria-live="polite"></div>
+  </section>
+
+  <!-- ═══ QUALIDADES ════════════════ -->
+  <section style="background:var(--cinza-card);border-top:1px solid var(--cinza-borda);border-bottom:1px solid var(--cinza-borda)">
+    <div class="container">
+      <h2 class="section-titulo">Qualidades disponíveis para download</h2>
+      <div class="features-grid">
+        <div class="feature-card" style="border-color:rgba(255,214,0,0.3)">
+          <div class="feature-icon">🏆</div>
+          <h3 style="color:#FFD600">4K Ultra HD — 2160p</h3>
+          <p>Máxima resolução quando disponível. Ideal para TVs 4K. Arquivo maior (~500MB por hora).</p>
+        </div>
+        <div class="feature-card" style="border-color:rgba(255,0,0,0.2)">
+          <div class="feature-icon">🎬</div>
+          <h3>Full HD — 1080p</h3>
+          <p>A melhor opção para a maioria dos usos. Qualidade excelente, tamanho gerenciável.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📺</div>
+          <h3>HD — 720p</h3>
+          <p>Ótimo equilíbrio. Qualidade HD com arquivo menor. Perfeito para celular e tablet.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>SD — 480p</h3>
+          <p>Arquivo compacto. Bom para economizar espaço ou para vídeos que serão vistos em telas pequenas.</p>
+        </div>
+        <div class="feature-card" style="border-color:rgba(0,200,83,0.3)">
+          <div class="feature-icon">🎵</div>
+          <h3 style="color:var(--verde)">MP3 — Só o áudio</h3>
+          <p>Extraia apenas o áudio em até 320kbps. Veja também a <a href="/pages/mp3/" style="color:var(--verde)">página YouTube MP3</a>.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🖼️</div>
+          <h3>Thumbnail HD</h3>
+          <p>Baixe só a capa do vídeo. Veja a <a href="/pages/thumbnail/" style="color:var(--verde)">página de Thumbnail</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TUTORIAL ════════════════ -->
+  <section>
+    <div class="container">
+      <h2 class="section-titulo">Como baixar vídeo do YouTube — Tutorial</h2>
+      <div class="passos">
+        <div class="passo">
+          <div class="passo-num">1</div>
+          <div class="passo-texto">
+            <h3>Copie o link do vídeo no YouTube</h3>
+            <p>Clique em "Compartilhar" abaixo do vídeo e depois em "Copiar link". Ou copie a URL da barra de endereço do navegador. Funciona com qualquer vídeo público.</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">2</div>
+          <div class="passo-texto">
+            <h3>Cole o link aqui e clique em Baixar</h3>
+            <p>Cole no campo acima (Ctrl+V ou toque em Colar). O BaixaVid detecta automaticamente que é um YouTube e analisa as qualidades disponíveis.</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">3</div>
+          <div class="passo-texto">
+            <h3>Escolha a qualidade e formato</h3>
+            <p>Selecione entre 4K, 1080p, 720p, 480p (MP4) ou MP3. Cada opção mostra o tamanho estimado do arquivo. Escolha o que melhor atende à sua necessidade.</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">4</div>
+          <div class="passo-texto">
+            <h3>Baixe e pronto!</h3>
+            <p>Clique no botão de download da qualidade escolhida. O vídeo MP4 é salvo direto no seu computador ou celular.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FAQ ══════════════════════ -->
+  <section style="background:var(--cinza-card);border-top:1px solid var(--cinza-borda);border-bottom:1px solid var(--cinza-borda)">
+    <div class="container">
+      <h2 class="section-titulo">Perguntas sobre baixar YouTube</h2>
+      <div class="faq-lista">
+        <div class="faq-item">
+          <button class="faq-pergunta">Posso baixar YouTube Shorts? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Sim! O BaixaVid suporta links de YouTube Shorts (youtube.com/shorts/...). Cole o link normalmente e baixe em MP4 ou MP3.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">Funciona com vídeos muito longos (filmes, lives)? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Sim, funciona com vídeos de qualquer duração. Note que vídeos longos em 4K geram arquivos grandes — tenha espaço disponível no dispositivo.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">Posso baixar vídeo do YouTube no celular? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Sim! Acesse o BaixaVid pelo navegador do celular (Chrome, Safari, Firefox). O download vai direto para a pasta de Downloads do seu Android ou iPhone.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">É possível baixar playlist do YouTube? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Use a ferramenta de <a href="/pages/lote/" style="color:var(--verde)">Download em Lote</a>: cole os links dos vídeos da playlist (um por linha) e baixe todos de uma vez.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">⬇️ Baixa<span>Vid</span></div>
+      <p class="footer-desc">YouTube MP4 e MP3 grátis. O downloader brasileiro.</p>
+    </div>
+    <div class="footer-col">
+      <h4>YouTube</h4>
+      <ul>
+        <li><a href="/pages/youtube/">Baixar MP4</a></li>
+        <li><a href="/pages/mp3/">Converter MP3</a></li>
+        <li><a href="/pages/thumbnail/">Baixar Thumbnail</a></li>
+        <li><a href="/pages/lote/">Download em Lote</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/legal/termos/">Termos de Uso</a></li>
+        <li><a href="/legal/privacidade/">Privacidade</a></li>
+        <li><a href="/legal/dmca/">DMCA</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Idiomas</h4>
+      <ul>
+        <li><a href="/pages/youtube/">🇧🇷 Português</a></li>
+        <li><a href="/en/youtube/">🇺🇸 English</a></li>
+        <li><a href="/es/youtube/">🇪🇸 Español</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 <a href="/">BaixaVid</a>. Não somos afiliados ao YouTube ou Google.</p>
+  </div>
+</footer>
+
+<script src="/js/main.js" defer></script>
+</body>
+</html>

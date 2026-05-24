@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baixar Thumbnail YouTube em Alta Resolução | BaixaVid</title>
+  <meta name="description" content="Baixe a miniatura (thumbnail) de qualquer vídeo do YouTube em HD. Cole o link, veja a prévia e salve a capa em alta resolução. Grátis e instantâneo.">
+  <meta name="keywords" content="baixar thumbnail youtube, miniatura youtube, capa youtube, thumbnail youtube hd, salvar thumbnail youtube">
+  <link rel="canonical" href="https://www.baixavid.com.br/pages/thumbnail/">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.baixavid.com.br/pages/thumbnail/">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#00C853">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.baixavid.com.br/" },
+      { "@type": "ListItem", "position": 2, "name": "Thumbnail YouTube", "item": "https://www.baixavid.com.br/pages/thumbnail/" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header>
+  <a href="/" class="logo">⬇️ Baixa<span>Vid</span></a>
+  <button class="nav-toggle">☰</button>
+  <nav>
+    <a href="/pages/tiktok/">TikTok</a>
+    <a href="/pages/instagram/">Instagram</a>
+    <a href="/pages/youtube/">YouTube</a>
+    <a href="/pages/mp3/" style="color:var(--verde)">YouTube MP3 🔥</a>
+    <a href="/pages/thumbnail/" class="ativo">Thumbnail</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <nav aria-label="Breadcrumb" style="margin-bottom:16px">
+      <ol style="display:flex;gap:8px;list-style:none;font-size:0.78rem;color:var(--cinza-texto);justify-content:center">
+        <li><a href="/" style="color:var(--cinza-texto);text-decoration:none">Início</a></li>
+        <li style="color:var(--cinza-borda)">›</li>
+        <li style="color:var(--verde)">Thumbnail YouTube</li>
+      </ol>
+    </nav>
+
+    <div class="badge" style="background:rgba(255,214,0,0.1);border-color:rgba(255,214,0,0.3);color:#FFD600">
+      🖼️ Baixar Thumbnail YouTube
+    </div>
+
+    <h1>Baixar Thumbnail<br><em>YouTube em HD</em></h1>
+    <p>Cole o link de qualquer vídeo do YouTube e baixe a miniatura (capa) em alta resolução. Útil para criadores de conteúdo, designers e pesquisas.</p>
+
+    <div class="download-box">
+      <div class="input-wrapper">
+        <button class="btn-colar" onclick="colarParaThumbnail()">📋 Colar</button>
+        <input type="url" id="thumb-url" placeholder="https://www.youtube.com/watch?v=..." autocomplete="off">
+        <button class="btn-baixar" onclick="extrairThumbnail()" style="background:#FFD600;color:#000">🖼️ Extrair</button>
+      </div>
+    </div>
+
+    <div id="thumb-resultado"></div>
+  </section>
+
+  <!-- ═══ TAMANHOS ══════════════════ -->
+  <section style="background:var(--cinza-card);border-top:1px solid var(--cinza-borda);border-bottom:1px solid var(--cinza-borda)">
+    <div class="container">
+      <h2 class="section-titulo">Tamanhos disponíveis</h2>
+      <div class="features-grid">
+        <div class="feature-card" style="border-color:rgba(255,214,0,0.3)">
+          <div class="feature-icon">🏆</div>
+          <h3 style="color:#FFD600">Maxres — 1280×720</h3>
+          <p>Maior resolução disponível. Qualidade Full HD. Disponível na maioria dos vídeos.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>HQ — 480×360</h3>
+          <p>Alta qualidade, arquivo menor. Bom para uso em sites ou redes sociais.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>MQ — 320×180</h3>
+          <p>Qualidade média, arquivo leve. Para previews ou miniaturas pequenas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TUTORIAL ════════════════ -->
+  <section>
+    <div class="container">
+      <h2 class="section-titulo">Como baixar thumbnail do YouTube</h2>
+      <div class="passos">
+        <div class="passo">
+          <div class="passo-num">1</div>
+          <div class="passo-texto">
+            <h3>Copie o link do vídeo</h3>
+            <p>No YouTube, clique em "Compartilhar" → "Copiar link". Funciona com qualquer vídeo público.</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">2</div>
+          <div class="passo-texto">
+            <h3>Cole aqui e clique em Extrair</h3>
+            <p>Cole o link no campo e clique em "🖼️ Extrair". A thumbnail aparece na tela em segundos.</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">3</div>
+          <div class="passo-texto">
+            <h3>Baixe no tamanho desejado</h3>
+            <p>Escolha entre Full HD (1280×720) ou outros tamanhos. Clique em Download para salvar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">⬇️ Baixa<span>Vid</span></div>
+      <p class="footer-desc">Thumbnail, vídeos e MP3 do YouTube. Grátis.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Ferramentas YouTube</h4>
+      <ul>
+        <li><a href="/pages/youtube/">Baixar Vídeo</a></li>
+        <li><a href="/pages/mp3/">Converter MP3</a></li>
+        <li><a href="/pages/thumbnail/">Thumbnail HD</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/legal/termos/">Termos</a></li>
+        <li><a href="/legal/privacidade/">Privacidade</a></li>
+        <li><a href="/legal/dmca/">DMCA</a></li>
+      </ul>
+    </div>
+    <div class="footer-col"></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 <a href="/">BaixaVid</a>. Não afiliado ao YouTube.</p>
+  </div>
+</footer>
+
+<script src="/js/main.js" defer></script>
+<script>
+function colarParaThumbnail() {
+  navigator.clipboard.readText().then(t => {
+    document.getElementById('thumb-url').value = t;
+  }).catch(() => {});
+}
+</script>
+</body>
+</html>

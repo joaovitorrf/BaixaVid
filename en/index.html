@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BaixaVid — Download TikTok, Instagram, YouTube Videos Free</title>
+  <meta name="description" content="Download videos from TikTok without watermark, Instagram Reels, YouTube MP4 and MP3, Kwai and Facebook for free. No registration, no app needed. Fast and easy.">
+  <meta name="keywords" content="download tiktok without watermark, instagram reels downloader, youtube mp4 download, download tiktok videos free, video downloader online">
+  <link rel="canonical" href="https://www.baixavid.com.br/en/">
+  <meta property="og:title" content="BaixaVid — Download TikTok, Instagram, YouTube Free">
+  <meta property="og:description" content="Download videos without watermark from any platform. Free, fast, no sign-up.">
+  <meta property="og:url" content="https://www.baixavid.com.br/en/">
+  <meta property="og:locale" content="en_US">
+  <link rel="alternate" hreflang="en" href="https://www.baixavid.com.br/en/">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.baixavid.com.br/">
+  <link rel="alternate" hreflang="es" href="https://www.baixavid.com.br/es/">
+  <link rel="alternate" hreflang="x-default" href="https://www.baixavid.com.br/">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#00C853">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "BaixaVid",
+    "url": "https://www.baixavid.com.br/en/",
+    "description": "Download videos from TikTok without watermark, Instagram Reels, YouTube MP4 and MP3, Kwai and Facebook for free.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "All",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "inLanguage": "en"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How to download TikTok without watermark?", "acceptedAnswer": { "@type": "Answer", "text": "Paste the TikTok video link in the field above, click Download, then select 'Without watermark'. The download starts in seconds." } },
+      { "@type": "Question", "name": "Is BaixaVid free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, BaixaVid is 100% free. No account, no app, no payment required." } },
+      { "@type": "Question", "name": "Does it work on iPhone?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! BaixaVid works on any device with a browser — iPhone, Android, or computer." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header>
+  <a href="/en/" class="logo">⬇️ Baixa<span>Vid</span></a>
+  <button class="nav-toggle">☰</button>
+  <nav>
+    <a href="/en/tiktok/">TikTok</a>
+    <a href="/en/instagram/">Instagram</a>
+    <a href="/en/youtube/">YouTube</a>
+    <a href="/en/mp3/" style="color:var(--verde)">YouTube MP3 🔥</a>
+    <a href="/en/kwai/">Kwai</a>
+    <a href="/en/facebook/">Facebook</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="badge">🌍 Download videos from any platform · 100% Free</div>
+
+    <h1>Download Videos<br><em>Without Watermark</em></h1>
+    <p>Paste a link from TikTok, Instagram, YouTube, Kwai or Facebook. We detect the platform automatically and deliver the best format. No sign-up, no app.</p>
+
+    <div class="download-box">
+      <div class="input-wrapper">
+        <button class="btn-colar" onclick="colarDaAreaDeTransferencia()">📋 Paste</button>
+        <input type="url" id="url-input" placeholder="Paste video link here..." autocomplete="off">
+        <button class="btn-baixar" id="btn-baixar">⬇️ Download</button>
+      </div>
+      <div class="plataformas-suportadas">
+        <span>Supports:</span>
+        <a href="/en/tiktok/" class="plat-icon"><span class="dot dot-tiktok"></span> TikTok</a>
+        <a href="/en/instagram/" class="plat-icon"><span class="dot dot-instagram"></span> Instagram</a>
+        <a href="/en/youtube/" class="plat-icon"><span class="dot dot-youtube"></span> YouTube</a>
+        <a href="/en/kwai/" class="plat-icon"><span class="dot dot-kwai"></span> Kwai</a>
+        <a href="/en/facebook/" class="plat-icon"><span class="dot dot-facebook"></span> Facebook</a>
+      </div>
+    </div>
+
+    <div id="loading" aria-live="polite" role="status">
+      <div class="loading-texto">Detecting video...</div>
+      <div class="loading-sub">Analyzing available quality...</div>
+      <div class="progress-bar-container"><div class="progress-bar"></div></div>
+      <div class="ad-banner"><span>Advertisement</span></div>
+    </div>
+    <div id="resultado" aria-live="polite"></div>
+  </section>
+
+  <div class="stats-bar">
+    <div class="stat"><span class="stat-num">5</span><span class="stat-label">Platforms</span></div>
+    <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Free</span></div>
+    <div class="stat"><span class="stat-num">0</span><span class="stat-label">Sign-ups needed</span></div>
+    <div class="stat"><span class="stat-num">4K</span><span class="stat-label">Max quality</span></div>
+  </div>
+
+  <!-- PLATFORMS -->
+  <section>
+    <div class="container">
+      <h2 class="section-titulo">Download from any platform</h2>
+      <p class="section-sub">Each platform has a dedicated page with tutorial and FAQ</p>
+      <div class="plat-grid">
+        <a href="/en/tiktok/" class="plat-card tiktok">
+          <div class="plat-emoji">🎵</div>
+          <div><h3>Download TikTok</h3><p>Without watermark, HD quality. Supports public videos.</p></div>
+          <span class="plat-arrow">See →</span>
+        </a>
+        <a href="/en/instagram/" class="plat-card instagram">
+          <div class="plat-emoji">📸</div>
+          <div><h3>Download Instagram</h3><p>Reels, Stories, IGTV in high quality.</p></div>
+          <span class="plat-arrow">See →</span>
+        </a>
+        <a href="/en/youtube/" class="plat-card youtube">
+          <div class="plat-emoji">▶️</div>
+          <div><h3>Download YouTube</h3><p>MP4 up to 4K and MP3 audio.</p></div>
+          <span class="plat-arrow">See →</span>
+        </a>
+        <a href="/en/mp3/" class="plat-card mp3">
+          <div class="plat-emoji">🎵</div>
+          <div><h3>YouTube to MP3</h3><p>Convert any YouTube video to MP3 in seconds.</p></div>
+          <span class="plat-arrow" style="color:var(--verde)">🔥 Popular</span>
+        </a>
+        <a href="/en/kwai/" class="plat-card kwai">
+          <div class="plat-emoji">🎬</div>
+          <div><h3>Download Kwai</h3><p>Without watermark, straight to your phone.</p></div>
+          <span class="plat-arrow">See →</span>
+        </a>
+        <a href="/en/facebook/" class="plat-card facebook">
+          <div class="plat-emoji">👥</div>
+          <div><h3>Download Facebook</h3><p>Public videos in HD and SD quality.</p></div>
+          <span class="plat-arrow">See →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section style="background:var(--cinza-card);border-top:1px solid var(--cinza-borda);border-bottom:1px solid var(--cinza-borda)">
+    <div class="container">
+      <h2 class="section-titulo">How to download videos — Step by step</h2>
+      <div class="passos">
+        <div class="passo">
+          <div class="passo-num">1</div>
+          <div class="passo-texto">
+            <h3>Copy the video link</h3>
+            <p>Open TikTok, Instagram, YouTube or any other platform. Tap "Share" then "Copy link".</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">2</div>
+          <div class="passo-texto">
+            <h3>Paste it here on BaixaVid</h3>
+            <p>Tap the field above and paste the link (Ctrl+V on desktop or tap "Paste" on mobile).</p>
+          </div>
+        </div>
+        <div class="passo">
+          <div class="passo-num">3</div>
+          <div class="passo-texto">
+            <h3>Choose format and download</h3>
+            <p>Select quality: 1080p HD, 720p, or MP3 for audio only. Click and it downloads!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="container">
+      <h2 class="section-titulo">Frequently Asked Questions</h2>
+      <div class="faq-lista">
+        <div class="faq-item">
+          <button class="faq-pergunta">How to download TikTok without watermark? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Paste the TikTok video URL in the field above, click Download, and select "Without watermark". The video downloads in HD quality without the TikTok logo.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">Does BaixaVid work on iPhone? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Yes! BaixaVid works on any device — iPhone (Safari/Chrome), Android, tablet, or desktop computer. No app installation required.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">Is there a download limit? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>No limits. You can download as many videos as you need, completely free, without creating an account.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-pergunta">How to convert YouTube to MP3? <span class="faq-chevron">▼</span></button>
+          <div class="faq-resposta"><p>Visit our <a href="/en/mp3/">YouTube to MP3</a> page, paste the YouTube link and click Convert. Your MP3 will be ready in seconds.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGE SECTION -->
+  <section style="background:var(--cinza-card);border-top:1px solid var(--cinza-borda)">
+    <div class="container" style="text-align:center">
+      <h2 class="section-titulo" style="font-size:1.4rem">Available in 3 languages</h2>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a href="/" class="btn btn-outline">🇧🇷 Português (BR)</a>
+        <a href="/en/" class="btn btn-verde">🇺🇸 English</a>
+        <a href="/es/" class="btn btn-outline">🇪🇸 Español</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">⬇️ Baixa<span>Vid</span></div>
+      <p class="footer-desc">The video downloader. Free, no sign-up, no app needed.</p>
+      <div class="footer-idiomas">
+        <a href="/" class="idioma-btn">🇧🇷 PT</a>
+        <a href="/en/" class="idioma-btn ativo">🇺🇸 EN</a>
+        <a href="/es/" class="idioma-btn">🇪🇸 ES</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Platforms</h4>
+      <ul>
+        <li><a href="/en/tiktok/">Download TikTok</a></li>
+        <li><a href="/en/instagram/">Download Instagram</a></li>
+        <li><a href="/en/youtube/">Download YouTube</a></li>
+        <li><a href="/en/mp3/">YouTube to MP3</a></li>
+        <li><a href="/en/facebook/">Download Facebook</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="/pages/thumbnail/">YouTube Thumbnail</a></li>
+        <li><a href="/pages/lote/">Batch Download</a></li>
+        <li><a href="/blog/">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/legal/termos/">Terms of Use</a></li>
+        <li><a href="/legal/privacidade/">Privacy Policy</a></li>
+        <li><a href="/legal/dmca/">DMCA</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 <a href="/en/">BaixaVid</a>. Not affiliated with TikTok, Instagram, YouTube, Kwai or Facebook.</p>
+  </div>
+</footer>
+
+<script src="/js/main.js" defer></script>
+</body>
+</html>

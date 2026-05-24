@@ -1,0 +1,37 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f1a12"/>
+      <stop offset="100%" style="stop-color:#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="arrow-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#39FF8C"/>
+      <stop offset="100%" style="stop-color:#00C853"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded square (maskable) -->
+  <rect width="512" height="512" rx="100" fill="url(#bg)"/>
+
+  <!-- Subtle grid -->
+  <rect x="0" y="0" width="512" height="512" rx="100" fill="#00C853" fill-opacity="0.04"/>
+
+  <!-- Green top accent bar -->
+  <rect x="80" y="72" width="352" height="6" rx="3" fill="#00C853" fill-opacity="0.4"/>
+
+  <!-- Down arrow icon - main element -->
+  <!-- Arrow shaft -->
+  <rect x="228" y="140" width="56" height="160" rx="28" fill="url(#arrow-grad)"/>
+
+  <!-- Arrow head -->
+  <path d="M 130 270 L 256 390 L 382 270" fill="none" stroke="url(#arrow-grad)" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Bottom base line (download shelf) -->
+  <rect x="120" y="400" width="272" height="14" rx="7" fill="#00C853"/>
+
+  <!-- Small accent dots -->
+  <circle cx="150" cy="156" r="8" fill="#00C853" fill-opacity="0.5"/>
+  <circle cx="362" cy="156" r="8" fill="#00C853" fill-opacity="0.5"/>
+  <circle cx="150" cy="356" r="6" fill="#00C853" fill-opacity="0.3"/>
+  <circle cx="362" cy="356" r="6" fill="#00C853" fill-opacity="0.3"/>
+</svg>

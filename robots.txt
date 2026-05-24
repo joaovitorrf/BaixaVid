@@ -1,0 +1,32 @@
+# BaixaVid — robots.txt
+# https://www.baixavid.com.br
+
+User-agent: *
+Allow: /
+
+# Bloquear páginas sem valor de indexação
+Disallow: /legal/
+
+# Permitir explicitamente páginas-chave
+Allow: /pages/
+Allow: /blog/
+Allow: /en/
+Allow: /es/
+
+# Google AdsBot
+User-agent: AdsBot-Google
+Allow: /
+
+# Crawl delay para bots menos importantes
+User-agent: SemrushBot
+Crawl-delay: 10
+
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: MJ12bot
+Crawl-delay: 30
+
+# Sitemap
+Sitemap: https://www.baixavid.com.br/sitemap.xml
+Sitemap: https://www.baixavid.com.br/sitemap-blog.xml
